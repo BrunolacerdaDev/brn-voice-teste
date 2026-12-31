@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Sua voz passa pelo ouvido, no seu PC; a IA que você escolher decide; as mãos executam no seu PC, com ajuda dos olhos." style="font-family:'Segoe UI Variable Text','Segoe UI',system-ui,-apple-system,sans-serif">
+<title>Ouvido, no seu PC; quem decide, a IA que você escolher; olhos e mãos, no seu PC</title>
+<style>.f{stroke-dasharray:5 7;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-12}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<rect x=".5" y=".5" width="999" height="299" rx="18" fill="#0f201b" stroke="#26423a"/>
+<g fill="#17302a" stroke-width="1.5">
+<rect x="32" y="40" width="210" height="172" rx="14" stroke="#0aac23"/><rect x="274" y="40" width="210" height="172" rx="14" stroke="#338ced"/><rect x="516" y="40" width="210" height="172" rx="14" stroke="#0aac23"/><rect x="758" y="40" width="210" height="172" rx="14" stroke="#0aac23"/></g>
+<g stroke="#a9bcb2" stroke-width="2.500" class="f"><path d="M243 126h30M485 126h30M727 126h30"/></g>
+<g fill="#a6e24d" font-size="17" font-weight="600"><text x="52" y="76">1</text><text x="294" y="76">2</text><text x="536" y="76">3</text><text x="778" y="76">4</text></g>
+<g fill="#f1f6f2" font-size="24" font-weight="600"><text x="52" y="112">Ouvido</text><text x="294" y="112">Quem decide</text><text x="536" y="112">Olhos</text><text x="778" y="112">Mãos</text></g>
+<g fill="#a9bcb2" font-size="17">
+<text x="52" y="146">Transforma sua</text><text x="52" y="169">fala em texto.</text>
+<text x="294" y="146">Entende o pedido e</text><text x="294" y="169">escolhe o que fazer.</text>
+<text x="536" y="146">Acham ícones e</text><text x="536" y="169">imagens sem nome.</text>
+<text x="778" y="146">Clicam, digitam,</text><text x="778" y="169">arrastam e abrem.</text></g>
+<g font-size="17" fill="#cfdcd4"><circle cx="44" cy="254" r="7" fill="#0aac23"/><text x="60" y="260">Roda no seu PC</text><circle cx="224" cy="254" r="7" fill="#338ced"/><text x="240" y="260">Você escolhe: Claude, ChatGPT, Gemini ou um modelo no próprio PC</text></g>
+</svg>

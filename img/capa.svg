@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-label="BRN Voice: controle o Windows falando em português. Teste fechado, inscrições abertas." style="font-family:'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif">
+<title>BRN Voice: controle o Windows falando em português. Teste fechado, inscrições abertas.</title>
+<style>
+.p{opacity:0;animation:p 12s infinite}.p2{animation-delay:3s}.p3{animation-delay:6s}.p4{animation-delay:9s}
+@keyframes p{0%{opacity:0}3%,22%{opacity:1}25%,100%{opacity:0}}
+.r{transform-origin:112px 318px;animation:r 2s ease-out infinite}@keyframes r{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.45);opacity:0}}
+@media (prefers-reduced-motion:reduce){.p,.r{animation:none}.p1{opacity:1}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17382d"/><stop offset=".55" stop-color="#0f201b"/><stop offset="1" stop-color="#0a1417"/></linearGradient>
+<linearGradient id="pill" x1="0" y1="0" x2="1" y2=".25"><stop offset="0" stop-color="#c4f060"/><stop offset=".5" stop-color="#8bd444"/><stop offset="1" stop-color="#3f9a2a"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="999" height="399" rx="22" fill="url(#bg)" stroke="#26423a"/>
+<rect x="64" y="52" width="312" height="36" rx="18" fill="#17302a" stroke="#3c6a50"/>
+<circle cx="86" cy="70" r="5" fill="#a6e24d"/>
+<text x="102" y="76" font-size="17" font-weight="600" fill="#cfe9c0">Teste fechado · inscrições abertas</text>
+<text x="61" y="168" font-size="76" font-weight="700" fill="#f1f6f2" letter-spacing="-1.5">BRN Voice</text>
+<text x="64" y="218" font-size="28" fill="#a9bcb2">Controle o Windows falando em português.</text>
+<rect x="64" y="272" width="872" height="92" rx="46" fill="url(#pill)" stroke="#e3f8c0" stroke-opacity=".7" stroke-width="1.5"/>
+<circle class="r" cx="112" cy="318" r="36" fill="none" stroke="#10200c" stroke-width="3"/>
+<circle cx="112" cy="318" r="36" fill="#10200c"/>
+<g fill="none" stroke="#a6e24d" stroke-width="3.4" stroke-linecap="round"><path d="M100 316v2a12 12 0 0 0 24 0v-2M112 330v6M105 336h14"/></g><rect x="105.500" y="300" width="13" height="24" rx="6.500" fill="#a6e24d"/>
+<g font-size="29" font-weight="500" fill="#10200c">
+<text class="p p1" x="172" y="328">“Abre o YouTube e pesquisa receita de bolo”</text>
+<text class="p p2" x="172" y="328">“Clica no segundo vídeo”</text>
+<text class="p p3" x="172" y="328">“Arrasta o relatório pra pasta Fotos”</text>
+<text class="p p4" x="172" y="328">“Abaixa o volume do Chrome pra 20”</text>
+</g></svg>

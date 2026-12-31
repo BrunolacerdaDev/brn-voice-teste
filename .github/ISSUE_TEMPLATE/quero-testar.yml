@@ -1,14 +1,19 @@
-name: Quero testar
-description: Pedido para entrar no teste fechado do BRN Voice
-title: "Quero testar"
+name: Inscrição no teste fechado
+description: Peça acesso ao BRN Voice, o programa que controla o Windows por voz.
+title: "Inscrição no teste"
 body:
   - type: markdown
     attributes:
-      value: "**Este pedido é público: não escreva e-mail, telefone nem senha.** Seu usuário do GitHub já vai junto."
+      value: |
+        ## Inscrição no teste fechado do BRN Voice
+        São três perguntas. Seu usuário do GitHub já vai junto com o pedido, e é para ele que o convite será enviado.
+
+        **Esta inscrição é pública: não escreva e-mail, telefone nem senha.**
   - type: dropdown
     id: ia
     attributes:
-      label: Qual IA você vai usar?
+      label: Qual IA você pretende usar?
+      description: É ela que entende o pedido e decide o que fazer. Dá para trocar depois.
       options:
         - Claude
         - ChatGPT
@@ -20,7 +25,8 @@ body:
   - type: dropdown
     id: placa
     attributes:
-      label: Qual sua placa de vídeo?
+      label: Qual é a sua placa de vídeo?
+      description: "Para conferir: Gerenciador de Tarefas > Desempenho > GPU."
       options:
         - NVIDIA
         - AMD
@@ -32,6 +38,6 @@ body:
     id: conhece
     attributes:
       label: De onde você conhece o Bruno?
-      description: Opcional, ajuda a aprovar.
+      description: Opcional. Ajuda na aprovação.
     validations:
       required: false
