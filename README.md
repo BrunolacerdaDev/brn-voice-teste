@@ -69,7 +69,7 @@ O que muda:
 
 O Skydive ganha em facilidade pra instalar e, pelo que a OpenAI mostra, em tarefa longa. O BRN Voice ganha em custo, em privacidade e em poder escolher a IA.
 
-Ainda não rodei os mesmos pedidos nos dois, lado a lado, então não dá pra dizer qual é mais rápido. Os dados do Skydive vêm do [anúncio](https://openai.com/index/meet-skydive/) da [página de ajuda](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) e da [página de preços](https://chatgpt.com/pricing/) da OpenAI, lidos em 30/12/2026.
+Ainda não rodei os mesmos pedidos nos dois, lado a lado, então não dá pra dizer qual é mais rápido. Os dados do Skydive vêm do [anúncio](https://openai.com/index/meet-skydive/), da [página de ajuda](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) e da [página de preços](https://chatgpt.com/pricing/) da OpenAI, lidos em 30/12/2026.
 
 ## Como funciona
 
