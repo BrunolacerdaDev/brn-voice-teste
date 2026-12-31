@@ -46,6 +46,31 @@ Os pedidos mais comuns nem passam por IA, por isso saem tão rápido. O "pedido 
 
 Os pedidos foram feitos num computador simulado, e as vozes dos testes são sintéticas. Com voz de gente, microfone comum e barulho em volta, ele vai errar mais. Quanto mais, é o que este teste vai mostrar. Os tempos e os ícones foram medidos num PC com placa RTX 5060 Ti.
 
+## Comparado com o Skydive
+
+O [Skydive](https://openai.com/index/meet-skydive/), da OpenAI, é o que existe de mais parecido, e foi dele que tirei a ideia de começar a agir antes de a frase acabar. Os dois recebem pedido por voz, abrem programas, clicam, digitam, mostram na tela onde fica alguma coisa, esperam alguns segundos antes de mandar uma mensagem e param com dois toques no Esc.
+
+O que muda:
+
+| | BRN Voice | Skydive |
+|---|---|---|
+| Preço | sem mensalidade própria, usa a conta de IA que você já tem (funcionou até com o ChatGPT grátis) | vem no ChatGPT Pro, a partir de R$ 525 por mês (no Plus, só um teste grátis de fim de ano) |
+| Limite de uso | só conta o pedido que precisa de IA; ouvir não gasta | 5 horas por semana no Pro mais barato, e ouvir em silêncio também conta |
+| Tempo de resposta | 0,33 a 1,8 s nos pedidos comuns, 2,32 s quando precisa de IA | a OpenAI não divulga em segundos; diz que reage 17 vezes mais rápido que o controle de computador que o ChatGPT já tinha |
+| Tarefas longas, com muitas etapas | ainda não medi | cerca de 2 minutos por tarefa no teste OSWorld 2.1, segundo a OpenAI |
+| Como enxerga a tela | lê o texto da janela, e usa a imagem só pra achar o que não tem nome | vídeo ao vivo da área de trabalho inteira |
+| O que sai do PC | texto, ou nada com um modelo local | vídeo da tela e som do microfone; a OpenAI diz que não guarda nenhum dos dois |
+| Qual IA | Claude, ChatGPT, Gemini ou modelo local | só a da OpenAI |
+| Pedido digitado | ainda não tem | tem |
+| Sem internet | funciona, com modelo local e menos acerto | não funciona |
+| Sistemas | Windows | Windows e Mac |
+| Instalação | baixar, instalar e configurar as peças | já vem no aplicativo do ChatGPT |
+| Placa de vídeo | faz diferença: sem ela, não reconhece ícones | não precisa de uma boa, o modelo roda na OpenAI |
+
+O Skydive ganha em facilidade pra instalar e, pelo que a OpenAI mostra, em tarefa longa. O BRN Voice ganha em custo, em privacidade e em poder escolher a IA.
+
+Ainda não rodei os mesmos pedidos nos dois, lado a lado, então não dá pra dizer qual é mais rápido. Os dados do Skydive vêm do [anúncio](https://openai.com/index/meet-skydive/) da [página de ajuda](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) e da [página de preços](https://chatgpt.com/pricing/) da OpenAI, lidos em 30/12/2026.
+
 ## Como funciona
 
 ![Ouvido, olhos e mãos rodam no seu PC; quem decide é a IA que você escolher](img/como-funciona.svg)
