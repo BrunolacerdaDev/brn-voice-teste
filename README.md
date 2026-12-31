@@ -14,7 +14,7 @@ Por isso o programa fica num repositório privado e eu libero o acesso pessoa po
 
 ## O que dá pra pedir
 
-| | |
+| Pra quê | Você fala |
 |---|---|
 | Programas e sites | "abre a calculadora", "abre o YouTube e pesquisa receita de bolo" |
 | O que está na tela | "clica no segundo vídeo", "clica no ícone de engrenagem", "rola pra baixo" |
