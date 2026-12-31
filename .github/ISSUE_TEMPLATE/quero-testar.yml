@@ -5,15 +5,16 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## Inscrição no teste fechado do BRN Voice
-        São três perguntas. Seu usuário do GitHub já vai junto com o pedido, e é para ele que o convite será enviado.
+        São três perguntas. Seu usuário do GitHub já vai junto, e é pra ele que eu mando o convite.
 
-        **Esta inscrição é pública: não escreva e-mail, telefone nem senha.**
+        O grupo é pequeno porque quero ter contato com quem está testando. Se você entrar, vou querer saber o que achou.
+
+        **Este pedido é público: não escreva e-mail, telefone nem senha.**
   - type: dropdown
     id: ia
     attributes:
       label: Qual IA você pretende usar?
-      description: É ela que entende o pedido e decide o que fazer. Dá para trocar depois.
+      description: É ela que entende os pedidos mais difíceis. Dá pra trocar depois.
       options:
         - Claude
         - ChatGPT
@@ -26,7 +27,7 @@ body:
     id: placa
     attributes:
       label: Qual é a sua placa de vídeo?
-      description: "Para conferir: Gerenciador de Tarefas > Desempenho > GPU."
+      description: "Pra conferir: Gerenciador de Tarefas > Desempenho > GPU."
       options:
         - NVIDIA
         - AMD
@@ -38,6 +39,6 @@ body:
     id: conhece
     attributes:
       label: De onde você conhece o Bruno?
-      description: Opcional. Ajuda na aprovação.
+      description: Opcional, mas me ajuda a saber quem é você.
     validations:
       required: false
